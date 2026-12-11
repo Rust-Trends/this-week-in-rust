@@ -43,6 +43,8 @@ and just ask the editors to select the category.
 
 ### Newsletters
 
+* [Rust Trends Issue 88 - Jiff 1.0 Brings Sane Time Zones to Rust](https://rust-trends.com/newsletter/jiff-1-0-brings-sane-time-zones-to-rust/)
+
 ### Project/Tooling Updates
 
 <!-- IMPORTANT NOTE: We are no longer accepting pull request submissions for the Project/Tooling Updates section.
